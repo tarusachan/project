@@ -1,0 +1,1 @@
+Select * from stg.my_info

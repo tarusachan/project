@@ -1,0 +1,8 @@
+sources:
+  - name: movies
+    description: "movie data"
+    schema: DBT_TSACHAN
+    tables:
+      - name: "S1_MOVIES"
+      - name: "S1_RATING"
+      - name: "S1_TAG"
